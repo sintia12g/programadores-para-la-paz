@@ -1,0 +1,4 @@
+1. inicio del programa
+2. Toma de decisiones.
+3. Un proceso.
+4. Una salida.
